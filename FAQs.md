@@ -53,7 +53,7 @@ D) Expert
 - We'll do a video about it, and we can share the link in this answer.
 
 **How to create first PR?**
-- Pictures of step by step [here](https://github.com/twindle-co/twindle/issues/57)
+- Pictures of step by step: [here](https://github.com/twindle-co/twindle/issues/57)
 - Video of PR steps:  [![here]()](https://youtu.be/bzaBiQQl6fU)
 
 **What are the two necessary tasks for being a part of Twindle (through Github)?**
