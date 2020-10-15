@@ -11,7 +11,7 @@ About 45/60 joined.
    * Independent (can work independently/mentor)
    * Active (say organizers)
 
-## Week 1
+### Week 1
 
 * everyone get onboard with setting up github account, clone repo, make changes to files
 * fork process (after cloning the repo)
