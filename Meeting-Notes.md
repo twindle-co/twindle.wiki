@@ -48,6 +48,7 @@ Thank you @sarathkumar6 and @vijaya-bhaskar for noting these during the meet.
 
 
 ## 14-Oct-2020
+### Week-1 Day-1
 
 About 45/60 joined.
 
@@ -59,9 +60,6 @@ About 45/60 joined.
    * Beginner (bare minimum experience)
    * Independent (can work independently/mentor)
    * Active (say organizers)
-
-### Week-1 Day-1
-
 * everyone get onboard with setting up github account, clone repo, make changes to files
 * fork process (after cloning the repo)
    * draft PR from gh website
