@@ -22,6 +22,7 @@ Because of time constraints there is going to be some process compromise initial
 - Start following twindle on twitter
 - Start retweeting - show appreciation to melissa, sarath, kenny, proful, sheetal, samruddhi jain, vijaya bhaskar
 - Team started to tweet, retweet, like; to show the appreciation to the team members
+- All the intentions are in right place; we just have to get things rolled out one after the other. This will take time and we shouldn't rush things
 
 Thanks Sarath, Kenny for noting these
 
