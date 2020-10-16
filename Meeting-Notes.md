@@ -3,15 +3,27 @@
 About 30 joined
 
 - We will start the website design with some basic design. We can iterate over time on this design. We will use plain HTML and CSS.
+- Why go ahead with working on mock, design, and development instead of getting into nitty gritty details design and color themes?
+Because of time constraints there is going to be some process compromise initially but that’s okay looking at a larger picture; we will improve
+
 - PRs - look into other people's PR, review it, add comments, ask questions, create PRs and then share the link in twitter asking others to review.
 - Proful will add people to the org on github.
-- Create videos based on relevant concepts that we learn.
+- Touch base on the code review process. A place to learn and take ownership on tagging reviewers to take a look and give their feedback.A PR must have two approvals to get merged. The logo selection process is still in progress and open to receive new logos
+- Touch base on twindle yt videos on PR creations; please feel free to make videos on the issues our team faces; it does have video length constraints, so please take note of it
+- Touch base on the PR merge conflict and new engineers must try to resolve issues; seek out for help if needed
 - Discord is available - can use it for audio/video calls whenever needed.
 - Everyone should promote twindle on twitter. We want others to become aware and join us to learn and grow. So when you work on something or learn something, or anyone tweets about it, you can like, retweet, etc. And use the hashtag #twindle. Also when someone helps you, or creates articles or videos, share and show appreciation. And we also need experienced people to help out.
+- Reiterate the fact that this is a teaching opportunity; please be patient until we start with coding
 - A few of us are impatient to get started. But the intention is to help others. The development will happen, but initially we need to make everyone comfortable. And being a developer is not just about coding - discussions, collaborations, building relationships, helping others, these are all essential. These will help you grow. Being a team player is very important too :)
 - PRs are important. It is useful to get experienced developer's feedback. Learning the best way to do things out of the million options that are there.
 - Don't take any of the feedback personally, its all about the learning more than anything. Take advantage of all the opportunities.
-- Played two games :partying_face: 
+- Played two games :partying_face:
+- Proful introduces a game on twitter
+- Start following twindle on twitter
+- Start retweeting - show appreciation to melissa, sarath, kenny, proful, sheetal, samruddhi jain, vijaya bhaskar
+- Team started to tweet, retweet, like; to show the appreciation to the team members
+
+Thanks Sarath, Kenny for noting these
 
 ## 15-Oct-2020
 ### Week-1 Day-2
