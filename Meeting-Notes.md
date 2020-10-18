@@ -12,16 +12,18 @@
 - A bunch of tasks are created to address API, Header, Footer content
 - All the practice version of html and css should go under playground folder not main source folders
 - Feel free to create issues and start working; we’ll improve our review process slowly
-- Label the issues appropriately i.e, design. documentatino, development
-- Avoid copying the code from stackoverflow or otherplatform; using those platforms to learn how to fix your issues not just copy the code
+- Label the issues appropriately i.e, design. documentation, development
+- Avoid copying the code from stackoverflow or other platforms; using those platforms to learn how to fix your issues not just copy the code
 - A little bit of discussion on the options to convert JSON to PDF conversion i.e., html2pdf JS lib, pdf2JS lib
-- Mira described about the limitations of Twitter API 1.1 and the benefots of 1.2 version
+- Mira described about the limitations of Twitter API 1.1 and the benefits of 1.2 version
 - Is there a limitation with API usage; Upto last seven days of data is displayed and looks like Twitter is working on making info available to devs/accessors
 - Discussion on the beta version of the product
 - Insights into the final version
 - Need to create a beta version UI mock up
 - Touch base on the MVP - minimum viable product
 - On the future of the product, building more features
+
+Thanks Sarath for capturing.
 
 ## 17-Oct-2020
 ### Week-1 Day-4
@@ -42,6 +44,8 @@
 - Vijaya Bhaskar, Samriddhi and Suraj is going to coordinate with team create issues i.e., HTML header, body etc.lh536, Eyram, techiegeek, lilfatfrank are interested to work.
 - Use Dribble to draw some inspiration..Vijaya Bhaskar, Samriddhi and Suraj is going to coordinate with team create issues i.e., HTML header, body etc.
 - Discussed about creating issues to capture good samples of designs. We can then create separate files for header, footer etc so people can contribute in parallel. We can start with the website design.
+
+Thanks Sarath and Kenny for capturing, Sravan for combining
 
 
 ## 16-Oct-2020
