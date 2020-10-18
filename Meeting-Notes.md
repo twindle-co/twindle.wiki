@@ -1,3 +1,28 @@
+## 18-Oct-2020
+### Week-1 Day-5
+20 people joined
+
+- Twitter API to fetch walkthrough by Kenny
+- UI design walkthrough by Sarath
+- Baby steps in getting started with coding the html template
+- Swati Rao made initial commits (yay)
+- Good start with the header
+- Kenny and Mira did wonderful job on the Twitter API Dev documentation 
+- Kenny is coming up with a way to use Mock API
+- A bunch of tasks are created to address API, Header, Footer content
+- All the practice version of html and css should go under playground folder not main source folders
+- Feel free to create issues and start working; we’ll improve our review process slowly
+- Label the issues appropriately i.e, design. documentatino, development
+- Avoid copying the code from stackoverflow or otherplatform; using those platforms to learn how to fix your issues not just copy the code
+- A little bit of discussion on the options to convert JSON to PDF conversion i.e., html2pdf JS lib, pdf2JS lib
+- Mira described about the limitations of Twitter API 1.1 and the benefots of 1.2 version
+- Is there a limitation with API usage; Upto last seven days of data is displayed and looks like Twitter is working on making info available to devs/accessors
+- Discussion on the beta version of the product
+- Insights into the final version
+- Need to create a beta version UI mock up
+- Touch base on the MVP - minimum viable product
+- On the future of the product, building more features
+
 ## 17-Oct-2020
 ### Week-1 Day-4
 40 people joined
