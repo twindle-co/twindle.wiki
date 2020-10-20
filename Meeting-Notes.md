@@ -1,4 +1,32 @@
-## 19-Ot-2020
+## 20-Oct-2019
+### Week-1 Day-7
+30 people joined
+
+**Phase 1 of the project**: Landing page/ http://twindle.co
+- Entice consumers to sign up to twindle (MVP).
+- No rush to get to the end product now; lets take it step by step.
+- In the process of identifying people good at different skilss i.e., JavaScript, Design
+- npm installation twindle.
+- Benefits over hosting on a server, avoid load balancing issue.
+- Daily meeting is important, but if you can’t make it that’s totally fine.
+- Touch base on the server part of collecting the user emails and storing it.
+- Reach out to fellow tech savvies for tech assistance.
+- A few of the team has started to work on the pdf generation, yay!
+
+**Phase 2 of the project**: Hosting
+- AWS serverless option over regular hosting.
+- Avoid load balancing issue.
+- Kudos to Tolga for creating the video on the nodes js stuff her worked on.
+- Kingsley did pretty good job on the API work.
+- Start sharing your feedback on the twindle logo and get the momentom going, also come up with new logo design.
+- Tolga explained a bit about the puppeteer to convert html to pdf.
+- Muhammad was able to convert json ePub format; He’ll be drafting a PR for other to look into it.
+- Checking out on people to see if anyone worked on the design or APi; Aderinto shared his experience with applying for twitter API
+- Come up with a strategy to apply for Twitter API with convincing  reasoning.
+- Come up with a strategy to apply for Twitter API with convincing  reasoning.
+- Tushar and Sarath to work on the improvements of home page.
+
+## 19-Oct-2020
 ### Week-1 Day-6
 33 people joined
 
