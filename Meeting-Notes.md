@@ -1,3 +1,22 @@
+## 19-Ot-2020
+### Week-1 Day-6
+33 people joined
+
+- Need to switch to independent work mode by guiding and reviewing tasks moving forward, due to time constraints
+- Kudos to Madhusudhanbabar(Krypton), Titi and, Tushar.
+- Kandpal on the UI design, coming up with good design in short time-frame.
+- Took time to put effort in to the design.
+- Kudos to Tolga on creating the puppeteer stuff for the pdf rendering.
+- Twindle’s first big achievemnt: 100 followers, many more to come.
+- Would love to see some ideas to come up with some logo for twindle.
+- Some active participation would good to see in the issue thread.
+- Kudos to Eyram on fabulous interest in reviewing PRs.
+- Must engage with the team and review PRs.
+- Record videos when you solve some issues that’ll be useful for others to follow.
+- Kenny talked about the self-driven attitude of team memebrs and node js work is coming along nice.
+- Mira described the work she did on the benefits and limitations of v2 of Twitter API.
+- In the future we may have more videos than direct meetings, so everyone can take it at their own pace.
+
 ## 18-Oct-2020
 ### Week-1 Day-5
 20 people joined
