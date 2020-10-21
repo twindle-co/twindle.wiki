@@ -1,8 +1,30 @@
+## 21-Oct-2019
+### Week-2 Day-1
+28 people joined
+
+- Planning to keep the daily stand up time to 30 mins; the community is growing
+- Please let the team know if you’re busy with other stuff; its all open-source
+- New tasks: 
+**Phase 1** - website and NPM install.
+- Everyone should run the issue 408 on you local machine to see if you’re able replicate the pdf conversion and post the screenshot on the issue.
+- Pull down the repo and run it locally; follow the instructions.
+- Update the http://READ.me file if you find any correction/addition to the project.
+- Please share the issues if you run into any.
+- Everyone should have access to assigning labels to the issues.
+- Based on the code contribution the groups are seggregated.
+- Tolga has created a video on the pdf creation using CLI.
+- Kudos to Sourabh on the twindle page.
+- Please feel free to retweet and share the work on the twindle, twitter is powerful.
+- Touch base on the UI design discussion with Tushar yesterday, once the mock up is ready please feel free to share your feedback.
+- Don’t feel that you’re duplicating stuff; this is a learning opportunity for many of us to get some expertise we would have to practice.
+- Please watch the video on why puppeteer is not the best option; find it on the twindle youtube channel.
+- Code more; less talk.
+
 ## 20-Oct-2019
 ### Week-1 Day-7
 30 people joined
 
-**Phase 1 of the project**: Landing page/ http://twindle.co
+**Phase 1**: Landing page/ http://twindle.co
 - Entice consumers to sign up to twindle (MVP).
 - No rush to get to the end product now; lets take it step by step.
 - In the process of identifying people good at different skilss i.e., JavaScript, Design
