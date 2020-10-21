@@ -1,3 +1,6 @@
+# Resolve Merge conflict
+
+### From Github
 
 1. Pull the changes from the main repo to your forked repo
 2. Check for changes (VS code also provides a prompt to resolve the conflict)
@@ -5,6 +8,8 @@
 4. Ask for review by reaching out on discord or twitter.
 
 ---
+
+### From Terminal/Git Bash
 
 To sync the Main repository and your Own repository from the **Terminal**, follow the steps below:
 
