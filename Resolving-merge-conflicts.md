@@ -13,18 +13,23 @@ To sync the Main repository and your Own repository from the **Terminal**, follo
 Open VSCode & open Terminal as Bash in VSCode **OR** Open Git Bash directly in your local Repository & write the following code
 
 1. Point to the main repo and pull from it. Create a new remote in local for pointing the main repo.
+
 `git remote add upstream https://github.com/twindle-co/twindle.git`
 
 2. To download all the changes and commits from main Repository to your local Repository.
+
 `git fetch upstream`
 
 3. The current branch will be updated to reflect the merge.
+
 `git merge upstream/main`
 
 4. Push the changes to own repository on Github.
+
 `git push origin main`
 
 (Alternative for step 2 & step 3)
+
 `git pull upstream main`
 
 Now your Own Repository & Main repository are in sync.
