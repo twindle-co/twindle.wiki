@@ -1,9 +1,44 @@
-## 21-Oct-2019
+## 22-Oct-2020
+### Week-2 Day-2
+20 people joined
+
+- Short and simple meeting so we have more time to work on tasks, or personal time.
+- Regularly talking for one hour may be stressful, but we will have a regular call and discuss briefly on issues, tasks, etc.
+- Thank you to everyone using twindle hashtag. More new people are getting to contribute by word of mouth. Proful gave a shoutout to all the people who shared tweets.
+- http://twindle.co homepage was created and pointed to the github. It auto generated the html files and the links and all are correctly pointed. 
+- Aravind joined, was impressed with the documentation we have come up with already.
+- Encouraged to put articles in the articles folder in docs. `/docs/articles`. Use naming convention as lowercase and hyphen in between words.
+- Don't need to be polished, grow as we grow, learn on the go. 
+- Nobody is paying us and asking for timelines. We can have team page, and also blog page so that we can showcase all the articles.
+- Raise PRs for adding any kinds of documentation to homepage.
+- Other projects repository have been created. `twindle-cli` and `twindle-web` have been created.
+- Mentioned about cli project and went through the readme and just elaborated on the points. We will use nodejs 14, use npm, no other libraries for - cli: all this is ensuring the defaults are available for users without extra steps. We will use airbnb coding standard. We can look at es6, and jest for testing.
+- Mentioned about web project. It will evolve over time and will have only one version of the homepage. Use vanilla html, css, js.
+- Github actions were setup by kenny.
+- Team md file being sorted out.
+- Nivetha created a good website design.
+- Melissa also created a good website design.
+- Video of discussion with Tolga is on youtube. Talks about his experiences, and aws.
+- Aravind joined from US. Word of mouth is working.
+- Kenny discussed about the github action how it was integrated with github. He will create a video about it.
+- Akshay and Pranav discussed about adding images to markdown http://teams.md file. Eyram is also helping out.
+- Vijaya Bhaskar mentioned about the website url not working without www.
+- Nneyen had a question about pull request. All commits are coming on a single pull request. How can we change the name of the pull request.
+
+**Countdown time 5 4 3 2 1 !**
+
+- Melissa interrupts! Which one of the other repos should we contribute to? Any ones that you like to. No restrictions. If you approach proful that you want to do something else, like angular or react, he will create a private repo and give access. But primary focus is for the phase 1.
+
+**Starting countdown again 5 4 3 2 1.**
+
+## 21-Oct-2020
 ### Week-2 Day-1
 28 people joined
 
 - Planning to keep the daily stand up time to 30 mins; the community is growing
 - Please let the team know if you’re busy with other stuff; its all open-source
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 - New tasks: 
 **Phase 1** - website and NPM install.
 - Everyone should run the issue 408 on you local machine to see if you’re able replicate the pdf conversion and post the screenshot on the issue.
