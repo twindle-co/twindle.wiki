@@ -1,5 +1,14 @@
 # Resolve Merge conflict
 
+> What is a merge conflict?
+
+Merge conflicts occur when competing changes are made to the same line of a file, or when one person edits a file and another person deletes the same file.
+A merge can enter a conflicted state at two separate points. When starting and during a merge process.
+
+> Solving merge conflicts
+
+The only correct way to solve conflicts is to pull new changes, create a new commit and push again. Multiple ways to do this depending on how you use git: through command line, VS code, some GUI etc.
+
 ### From Github
 
 1. Pull the changes from the main repo to your forked repo
