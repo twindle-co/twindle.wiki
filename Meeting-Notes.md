@@ -41,7 +41,7 @@
 **Phase 1** - website and NPM install.
 - Everyone should run the issue 408 on you local machine to see if you’re able replicate the pdf conversion and post the screenshot on the issue.
 - Pull down the repo and run it locally; follow the instructions.
-- Update the http://READ.me file if you find any correction/addition to the project.
+- Update the readme.md file if you find any correction/addition to the project.
 - Please share the issues if you run into any.
 - Everyone should have access to assigning labels to the issues.
 - Based on the code contribution the groups are seggregated.
@@ -57,7 +57,7 @@
 ### Week-1 Day-7
 30 people joined
 
-**Phase 1**: Landing page/ http://twindle.co
+**Phase 1**: Landing page https://www.twindle.co
 - Entice consumers to sign up to twindle (MVP).
 - No rush to get to the end product now; lets take it step by step.
 - In the process of identifying people good at different skilss i.e., JavaScript, Design
