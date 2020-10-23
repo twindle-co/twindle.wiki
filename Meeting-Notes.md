@@ -5,7 +5,7 @@
 - Short and simple meeting so we have more time to work on tasks, or personal time.
 - Regularly talking for one hour may be stressful, but we will have a regular call and discuss briefly on issues, tasks, etc.
 - Thank you to everyone using twindle hashtag. More new people are getting to contribute by word of mouth. Proful gave a shoutout to all the people who shared tweets.
-- http://twindle.co homepage was created and pointed to the github. It auto generated the html files and the links and all are correctly pointed. 
+- https://twindle.co homepage was created and pointed to the github. It auto generated the html files and the links and all are correctly pointed. 
 - Aravind joined, was impressed with the documentation we have come up with already.
 - Encouraged to put articles in the articles folder in docs. `/docs/articles`. Use naming convention as lowercase and hyphen in between words.
 - Don't need to be polished, grow as we grow, learn on the go. 
