@@ -1,3 +1,38 @@
+## 23-Oct-2020
+### Week-2 Day-3
+20 people joined
+
+- We can skip meeting for weekend so we can have more personal life. Proful will be available on demand.
+
+- Progress so far - very good progress. Very proud of the achievements. 
+- Slowly we will build the product. So much engagement and motivation from people. 
+- New people are joining. Many created the first PR. 
+- Encouraged to create new articles and link to the homepage. 
+- Initially there was less process and it was about understanding everyone and understanding their preferences js/html/css etc. 
+- Now we have a better understanding of all the people.
+- Now we have basic versions of all the code like cli, conversion to pdf, epub etc, and now we can combine it and make it complete.
+
+- Onboarding process is very smooth and new people can start and move quickly.
+- Team file image integration is created by Akshay and Pranav. 
+- Add your profile photo if you like. Just add a pic, or an avatar. 
+- This file will be used in the website. Working on this file will help everyone learn about merge conflicts.
+
+- **Contribute based on your availability, and personal time.**
+
+- The youtube channel will have more videos one to one discussions. 
+- Talked with Melissa about first PR. Talked with Praveen about nodejs pdf generation. Talked with Daniel about the twitter api integration code he contributed. Feedback to Frankie about his design. Youtube thumbnail by Kenny, can take some feedback.
+
+- Open source is about working with other people. 
+- Take the code and improvise and make changes. 
+- Discuss with others who contributed and understand their thought processes. 
+- Build personal connections.
+
+- Twindle cli package is created in npm repository. 
+- We will merge together all the other contributions of code and will eventually will have all the content. Will be strict in conventions.
+- Thanks to Fabio for sharing, and others too.
+
+- We are not building the next google or facebook. So we can take things slowly and move it forward.
+
 ## 22-Oct-2020
 ### Week-2 Day-2
 20 people joined
