@@ -1,5 +1,5 @@
-## 23-Oct-2020
-### Week-2 Day-3
+## 26-Oct-2020
+### Week-2 Day-4
 22 people joined
 
 - Initial chit chat: Vijaya Bhaskar, Kenny
@@ -26,6 +26,8 @@
 - Some discussion on the getting the Twitter API access; it is time consuming process.
 - Limitations on getting the premium access; we’re open source.
 - **Do not** upload your Twitter access key to github.
+
+***************************************************************** **2 DAYS OFF** ******************************************************************
 
 ## 23-Oct-2020
 ### Week-2 Day-3
