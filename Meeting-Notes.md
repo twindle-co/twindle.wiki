@@ -1,5 +1,34 @@
 ## 23-Oct-2020
 ### Week-2 Day-3
+22 people joined
+
+- Initial chit chat: Vijaya Bhaskar, Kenny
+- Touch base on the what we did so far.
+- Initial step kick off done, Collaboration with developers has been a phenomenal success.
+- Developed PR review process and encourage people to jump in.
+- Developers are contributing to 4th PR now; Good sign!
+
+- There are multiple designs created for landing page.
+- Few developers already created CLI code.
+- The team is running well and strengths of contributors have been identified; the next phase is to collaborate together and deliver the code.
+
+**Touchbase on the**
+- CLI (directory scaffolding)
+- Landing page (We’ve to arrive at a conclusion on which one we would like to go with and start working on that; it can be improved overtime.
+- Email collection - Madhusudhan is working on that; Tolga has an advanced solution.
+
+**Twitter API** 
+- Developers with access key can play around with the API and how to integerate it (You need a key to work with).
+- Next up would be to create twindle package; need to collaborate to get the project advancing. 
+- Saurabh’s thoughts on finalizing the design and developing the landing page; He will create an issue to create a polling to arrive at a design decision.
+- Proful will draft a polling in Twitter; has significantly large followers base.
+- Would be nice to have some developers validate the limitations of accessing threads in Twitter besides Kenny and Mira.
+- Some discussion on the getting the Twitter API access; it is time consuming process.
+- Limitations on getting the premium access; we’re open source.
+- **Do not** upload your Twitter access key to github.
+
+## 23-Oct-2020
+### Week-2 Day-3
 20 people joined
 
 - We can skip meeting for weekend so we can have more personal life. Proful will be available on demand.
