@@ -1,3 +1,31 @@
+## 27-Oct-2020
+### Week-2 Day-5
+20 people joined
+
+- What are the next steps for the new joinees after onboarding? 
+- How we can encourage people to start coding
+
+- From Vijaya Bhaskar, to understand the objective of the project and start small with HTML, CSS, and JS not to run into advanced libraries or frameworks
+- From Mira, from open source stand point the objective to get the threads from twitter; should be able to pick up tasks in their area of interests.
+- Create different types of timelines to complete tasks broken down.
+- From Trombley, understanding of html and css and slowly advance to JS.
+
+- Consider the level of proficiency of contributors and create walkthroughs to help the new contributors to navigate.
+- Consider segregating contributors into teams and assign tasks would be nice.
+
+- Allow new contributors to recreate some of code to understand how things work.
+- On the onboarding, create tasks and tag labels allow people to filter tasks - Kenny.
+- Resolving issues with HTML, CSS, Merge conflicts through collaboration.
+- Post the availability of contributors to collaborate.
+
+- Experienced developers need to help the beginners to understand the pdf conversion or the node js , CLI, or puppeteer etc.
+
+- How to resolve issues when bumped into? Hands-on resolution of issue with mentors.
+- Try to be proactive and take ownership of things that you believe things should be certain way.
+- Need more leaders within the group to advance the project.
+- Need people to coordinate with in the group to get the tasks resolved.
+- Also discussed about progress with Twitter API from Kenny and Mira.
+
 ## 26-Oct-2020
 ### Week-2 Day-4
 22 people joined
