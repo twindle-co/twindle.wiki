@@ -1,3 +1,33 @@
+## 28-Oct-2020
+### Week-2 Day-6
+17 people joined
+
+- The core part for phase 1 is CLI
+
+- To put it out there and receive some feedback. 
+- Initial versions would be pdf and ePub. 
+- We’ve enough options for pdf. 
+- We’re planning to use pupeeteer as it offers better styling features.
+- We need to focus on the pdf conversion for this week.
+
+- Create a http://READ.me file for the pdf.
+- For people with no twitter api access, we can come up with some mock data and do the conversion.
+
+- Everyone should get started with pdf conversion.
+
+- Kudos to Aderinto, Eyram, and Melissa for creating the demo of html & css issue. 🔥
+
+- Mira discussing about the twitter api access and got started to write some JS to grab the twitter handle and tweet id.
+- Aderinto discussing the Demo work he has contributed
+
+- Need volunteers to contribute to the videos. 👥
+
+- On segregating members intor small groups
+     HTML & CSS - Sarath, Vijaya Bhaskar
+     JS - Vijaya Bhaskar, Kenny, Trombley
+- The next action item is to collaborate and assign the tasks
+
+
 ## 27-Oct-2020
 ### Week-2 Day-5
 20 people joined
