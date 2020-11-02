@@ -6,7 +6,7 @@
 
 3. Install Node dependencies using the command `npm install`. (The package.json file under twindle-cli folder contains an attribute called dependencies. This contains all the dependencies. This command installs all of those.)
 
-4. Running the application: Once the bearer token is replaced and the dependencies are installed, run the application using the following command:
+4. Running the application: Use the following command:
 `node index.js -i <tweet_id> -f <file_format> -o <file_name_without_extension>`
 e.g. `node index.js -i 1323225367713255425 -o test`
 
