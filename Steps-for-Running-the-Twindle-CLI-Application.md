@@ -10,8 +10,8 @@
 
 ***
 
-* Step 3: Install Node dependencies from package.json: The package.json file under twindle-cli folder contains an attribute called dependencies. Install those dependencies using npm command. One sample command is shown below. Do the same for the other dependencies.
-> npm install dotenv
+* Step 3: Install Node dependencies from package.json: The package.json file under twindle-cli folder contains an attribute called dependencies. Install those dependencies using npm command:
+> npm install 
 
 
 ***
