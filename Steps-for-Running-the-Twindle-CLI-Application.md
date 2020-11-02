@@ -9,6 +9,8 @@
 4. Running the application: Once the bearer token is replaced and the dependencies are installed, run the application using the following command:
 `node index.js -i <tweet_id> -f <file_format> -o <file_name_without_extension>`
 
+e.g. `node index.js -i 1323225367713255425 -o test`
+
 Currently the output file is placed in the same twindle-cli folder. 
 
 This documentation may be updated if there are any further code changes. Please visit this page to check for modifications if you run into any issues.
