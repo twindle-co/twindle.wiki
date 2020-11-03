@@ -1,3 +1,19 @@
+## 03-Nov-2020
+### Week-3 Day-3
+10 people joined
+
+- Today we will have a brief meeting. Few people cannot join.
+- Proful was playing around with some threads. 
+- Puru also looking at edge cases. Image is not embedded right now. 
+- But we can do it later. On the generated pdf we could have some more detailed design. 
+- Include user only once, and then we can have the thread content. 
+- PDF needs to be A5 or A6 to render better in the Kindle. So far good progress though.
+- Everyone is encouraged to run the code and execute it. Error handling is improved by Puru. There is good progress.
+
+- Issues are cleaned up. We can keep issues more actionable. cli is making good progress - Vijay and Puru are helping out.
+- Issues: create breakdown of code related issues with step by step for beginners. Also create a way for others to work on the renderer without having the api key.
+- Some other discussions happened.
+
 ## 02-Nov-2020
 ### Week-3 Day-2
 10 people joined
