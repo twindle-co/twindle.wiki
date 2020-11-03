@@ -1,5 +1,69 @@
 ## 28-Oct-2020
 ### Week-2 Day-6
+15 people joined
+
+- Touch base on the ESLint and prettier and how it
+- Discuss about the design and hear from the team on which one to pick. 
+
+- Kenny: prefers last but one design because of its clean and minimalistic.
+- And the pdf, ePub icons from Sourabh’s.
+
+- Fabio - Prefers Sourabh’s design - color theme, clean.
+- What’s the first thing that comes to your mind; not a lotta text, easy to use, dropdown.
+
+- Mira - Prefers Sourabh’s design - spot on with what we’re doing.
+
+- The UI being clean entices users to go to next step
+- We need to pick the components from different designs
+
+- Aderinto - Entry 2 because 1) sign up 2) understand what the whole product is
+- Entry 2 clearly tells what to do
+- Minimalistic design
+
+- Eyram - Entry 5 because
+- Twitter is being use by wide-age group
+- White is noise-less background color
+
+- Vijaya Bhaskar - Entry 5 because
+
+- Color theme is very simple
+- Call-To-Action button is very straight forward
+
+- Viraj - Entry 5 is looking like Google Search
+
+- Pranav - Combination of Entry 2 + 3
+
+- We can take the logo concept from entry 3 to entry 5
+
+- Header is not readable in the design 3
+
+- Color themes could be optional
+
+- Sourabh: We should combine good party of each and every entry
+
+- Most of the sites have white background. So, why not purple was my thought.
+- Purple theme was pleasing to my eyes.
+
+- Melissa - Entry 5 because of the minimalistic nature.
+- Pleasing with the purple color theme.
+
+- Praveen: Entry 5 because of the color combination and less distraction.
+
+- Akshay Sharma: Need to focus on the center alignment, focus on content.
+
+- We can pick good parts from other designs.
+
+- Adetola: Entry 5 because easy to read.
+
+- Shekhar: Entry 2 + 5 looks great minimalistic.
+
+- Trombley - Entry 3 + 5 (simplicity) + Dark mode.
+- Minimal content.
+
+- Sarath to work with Joel Vinay Kumar and Sourabh.
+
+## 28-Oct-2020
+### Week-2 Day-6
 17 people joined
 
 - The core part for phase 1 is CLI
