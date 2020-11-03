@@ -1,3 +1,24 @@
+## 30-Oct-2020
+### Week-3 Day-1
+10 people joined
+
+- Friday so quick short discussion and wrap up quickly.
+
+- Sarath will share details about the UI.
+- PRs are good everyone is pitching in to review. Issues are still at large, we can cleanup over time.
+- Touch base on the directory scaffolding
+- Touch base on the design we've arrived at
+- Touch base on the Node JS and Twitter API integration; likely collaborate with interested Engineers
+- Some issues are created to move code from playground to twindle-cli folder in playground.
+- twindle-cli folder is available just jump in and organize code. Just focus on gluing together the pieces so far.
+- Akshay Kumar made a good PR - building a team json file.
+- Sarath: took all inputs from yesterday. Entry 5, 3, 2. Used center layout. Not too much content. Clean. Convey the message in some illustration, or icons.
+- That is a good point to start off. Slowly we can refine as the use cases move forward.
+- Discussion with Kenny about backend cli code part. 
+- Mira and Trombley pitched in and agreed to help out with combining the codebase. 
+- Vijaya mentioned that he was exploring puppetteer. 
+- We discussed to let Vijaya try scraping for tweets that are unavailable after 7 days.
+
 ## 29-Oct-2020
 ### Week-2 Day-7
 15 people joined
