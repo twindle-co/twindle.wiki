@@ -1,5 +1,5 @@
-## 28-Oct-2020
-### Week-2 Day-6
+## 29-Oct-2020
+### Week-2 Day-7
 15 people joined
 
 - Touch base on the ESLint and prettier and how it
