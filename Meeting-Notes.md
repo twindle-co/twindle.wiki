@@ -1,3 +1,22 @@
+## 02-Nov-2020
+### Week-3 Day-2
+10 people joined
+
+- Tolga showed a demo of twindle output running in the Kindle! And showed twindle cli running live with tweet id.
+- Twindle-web and twindle-cli has been moved to the repository root.
+- Twindle-cli is the first priority, will try to focus on that. 
+- Create issues, let others pick it up, otherwise pick it up towards.
+- Whoever needs help should ask for it. We can't go out asking everyone whether they need help. So please ask for help.
+- We don't want code review process to be a bottleneck. Because it is frustrating to get it merged. So we can have a free flowing code review, so we can accept all code if it looks okay. If it breaks someone else can fix it.
+
+- We will push off eslint, prettier, es6 etc because the most important thing is to get the product progress. 
+- First we need to focus on the functionality rather than to work on restrictions. Lets focus on the output. 
+- Also we can use any modules so that we can get the output done. We can do refactoring later as fit.
+
+- First priority is to run the code and contribute wherever you feel there is an issue. Ask Mira or Tolga for clarifications. Figure out open tasks.
+- Landing page is also making progress we will continue with it also. 
+- Saurabh has done the sample very well, and there is a video discussion which is useful for beginners.
+
 ## 30-Oct-2020
 ### Week-3 Day-1
 10 people joined
