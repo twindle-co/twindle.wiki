@@ -2,17 +2,17 @@
 ### Week-3 Day-3
 10 people joined
 
-- Today we will have a brief meeting. Few people cannot join.
+- Today we will have a brief meeting. 👥 Few people cannot join. 
 - Proful was playing around with some threads. 
 - Puru also looking at edge cases. Image is not embedded right now. 
 - But we can do it later. On the generated pdf we could have some more detailed design. 
 - Include user only once, and then we can have the thread content. 
-- PDF needs to be A5 or A6 to render better in the Kindle. So far good progress though.
-- Everyone is encouraged to run the code and execute it. Error handling is improved by Puru. There is good progress.
+- PDF needs to be A5 or A6 to render better in the Kindle. So far good progress though. 
+- Everyone is encouraged to run the code and execute it. Error handling is improved by Puru. There is good progress. 🔥
 
 - Issues are cleaned up. We can keep issues more actionable. cli is making good progress - Vijay and Puru are helping out.
-- Issues: create breakdown of code related issues with step by step for beginners. Also create a way for others to work on the renderer without having the api key.
-- Some other discussions happened.
+- Issues: create breakdown of code related issues with step by step for beginners. Also create a way for others to work on the renderer without having the api key. 
+- Some other discussions happened. 👥
 
 ## 02-Nov-2020
 ### Week-3 Day-2
@@ -26,12 +26,14 @@
 - We don't want code review process to be a bottleneck. Because it is frustrating to get it merged. So we can have a free flowing code review, so we can accept all code if it looks okay. If it breaks someone else can fix it.
 
 - We will push off eslint, prettier, es6 etc because the most important thing is to get the product progress. 
-- First we need to focus on the functionality rather than to work on restrictions. Lets focus on the output. 
+- First we need to focus on the functionality rather than to work on restrictions. Lets focus on the output. 👥
 - Also we can use any modules so that we can get the output done. We can do refactoring later as fit.
 
-- First priority is to run the code and contribute wherever you feel there is an issue. Ask Mira or Tolga for clarifications. Figure out open tasks.
+- First priority is to run the code and contribute wherever you feel there is an issue. 👥 Ask Mira or Tolga for clarifications. Figure out open tasks.
 - Landing page is also making progress we will continue with it also. 
 - Saurabh has done the sample very well, and there is a video discussion which is useful for beginners.
+
+******************************************************* ** 🧘‍♀️🧘‍♂️2 DAYS OFF** *******************************************************
 
 ## 30-Oct-2020
 ### Week-3 Day-1
@@ -41,12 +43,12 @@
 
 - Sarath will share details about the UI.
 - PRs are good everyone is pitching in to review. Issues are still at large, we can cleanup over time.
-- Touch base on the directory scaffolding
-- Touch base on the design we've arrived at
-- Touch base on the Node JS and Twitter API integration; likely collaborate with interested Engineers
+- Touch base on the directory scaffolding.
+- Touch base on the design we've arrived at.
+- Touch base on the Node JS and Twitter API integration; likely collaborate with interested Engineers.
 - Some issues are created to move code from playground to twindle-cli folder in playground.
 - twindle-cli folder is available just jump in and organize code. Just focus on gluing together the pieces so far.
-- Akshay Kumar made a good PR - building a team json file.
+- Akshay Kumar made a good PR - building a team json file. 🔥
 - Sarath: took all inputs from yesterday. Entry 5, 3, 2. Used center layout. Not too much content. Clean. Convey the message in some illustration, or icons.
 - That is a good point to start off. Slowly we can refine as the use cases move forward.
 - Discussion with Kenny about backend cli code part. 
@@ -62,37 +64,36 @@
 - Discuss about the design and hear from the team on which one to pick. 
 
 - Kenny: prefers last but one design because of its clean and minimalistic.
-- And the pdf, ePub icons from Sourabh’s.
+pdf, ePub icons from Sourabh’s.
 
-- Fabio - Prefers Sourabh’s design - color theme, clean.
+- Fabio: Prefers Sourabh’s design - color theme, clean.
 - What’s the first thing that comes to your mind; not a lotta text, easy to use, dropdown.
 
-- Mira - Prefers Sourabh’s design - spot on with what we’re doing.
+- Mira: Prefers Sourabh’s design - spot on with what we’re doing.
 
 - The UI being clean entices users to go to next step
 - We need to pick the components from different designs
 
-- Aderinto - Entry 2 because 1) sign up 2) understand what the whole product is
-- Entry 2 clearly tells what to do
-- Minimalistic design
+- Aderinto - Entry 2 because 
+1) sign up 
+2) understand what the whole product is
+Entry 2 clearly tells what to do
+Minimalistic design
 
 - Eyram - Entry 5 because
-- Twitter is being use by wide-age group
-- White is noise-less background color
+Twitter is being use by wide-age group
+White is noise-less background color
 
 - Vijaya Bhaskar - Entry 5 because
+Color theme is very simple
+Call-To-Action button is very straight forward
 
-- Color theme is very simple
-- Call-To-Action button is very straight forward
+- Viraj: Entry 5 is looking like Google Search
 
-- Viraj - Entry 5 is looking like Google Search
-
-- Pranav - Combination of Entry 2 + 3
+- Pranav: Combination of Entry 2 + 3
 
 - We can take the logo concept from entry 3 to entry 5
-
 - Header is not readable in the design 3
-
 - Color themes could be optional
 
 - Sourabh: We should combine good party of each and every entry
