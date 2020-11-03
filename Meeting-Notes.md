@@ -1,6 +1,6 @@
 ## 03-Nov-2020
 ### Week-3 Day-3
-10 people joined
+20 people joined
 
 - Today we will have a brief meeting. 👥 Few people cannot join. 
 - Proful was playing around with some threads. 
