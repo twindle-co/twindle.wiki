@@ -38,3 +38,4 @@ async function sendMail() {
 sendMail();
 
 ```
+Initially with this code we were having an issue where amazon was rejecting our emails though it seemed to have the correct PDF attached when we checked our Gmail sent list. That was due to a content-type being set to application/pdf. This is actually correct, but for some reason, Amazon does not accept emails with that content type. I have written more extensively about how I debugged it here: [Kindle content-type issue](https://github.com/twindle-co/twindle/issues/579#issuecomment-721734492)
