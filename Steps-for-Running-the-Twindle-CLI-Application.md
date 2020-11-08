@@ -1,8 +1,14 @@
 # Steps for running the Twindle Command Line Interface Application in Node.JS
 
-1. Twitter Developer Access: Please read [Wiki Page for Twitter API Access](https://github.com/twindle-co/twindle/wiki/Applying-for-Developer-Access-from-Twitter) for getting access from Twitter. Must make sure that the Bearer token is successfully copied over from Twitter.
+1. Twitter Developer Access: 
+Please read [Wiki Page for Twitter API Access](https://github.com/twindle-co/twindle/wiki/Applying-for-Developer-Access-from-Twitter) for getting access from Twitter. 
 
-2. Create a .env file under twindle-cli folder: In the twindle-cli folder, one can see an example.env file. Create a new .env file and copy the example file's contents over and paste the bearer token from the first step. Make sure that the new .env file is not committed to git since it contains your bearer token - it is your responsibility to keep it safe.
+Must make sure that the Bearer token is successfully copied over from Twitter.
+
+2. Create a .env file under twindle-cli folder: 
+In the twindle-cli folder, one can see an example.env file. 
+Create a new .env file and copy the example file's contents over and paste the bearer token from the first step. 
+*Make sure that the new .env file is not committed to git since it contains your bearer token - it is your responsibility to keep it safe.*
 
 3. Install Node dependencies using the command 
 `npm install`
