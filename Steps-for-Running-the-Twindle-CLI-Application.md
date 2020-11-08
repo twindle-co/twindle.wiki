@@ -10,7 +10,7 @@
 `node index.js -i <tweet_id> -f <file_format> -o <file_name_without_extension>`
 e.g. `node index.js -i 1323225367713255425 -o test`
 
-Currently the output file is placed in the same twindle-cli folder. 
+Currently the output file is placed in a TwindleLibrary in the  twindle-cli folder. In the TwindleLibrary is where all the tweets(pdf) are saved. 
 
 This documentation may be updated if there are any further code changes. Please visit this page to check for modifications if you run into any issues.
 a) Edited to change step 3 to `npm install` which will install all dependencies.
